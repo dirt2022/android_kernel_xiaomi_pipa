@@ -1,5 +1,3 @@
----
-
 # Xiaomi Pad 6 (pipa) Kernel
 
 **Android kernel for Xiaomi Pad 6 (codename: pipa).**
